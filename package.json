@@ -13,9 +13,9 @@
   },
   "homepage": "https://github.com/modularcode/modular-admin-html",
   "scripts": {
-    "dev": "npm run clean && (npm run assets:dev | npm run html:dev | npm run bundle:dev)",
-    "start": "npm run build",
-    "build": "npm run clean && (npm run assets:prod | npm run html:prod | npm run bundle:prod)",
+    "dev": "node init && npm run clean && (npm run assets:dev | npm run html:dev | npm run bundle:dev)",
+    "start": "node init && npm run build",
+    "build": "node init && npm run clean && (npm run assets:prod | npm run html:prod | npm run bundle:prod)",
     "deploy": "cross-env PUBLIC_PATH='/' npm run build && echo modular-admin-html.modularcode.io > ./dist/CNAME  && gh-pages -d dist --repo git@github.com:modularcode/modular-admin-html-demo.git --branch master",
     "assets:dev": "cpx \"src/_assets/**/*\" dist/bundle  --watch",
     "assets:prod": "cpx \"src/_assets/**/*\" dist/bundle ",
