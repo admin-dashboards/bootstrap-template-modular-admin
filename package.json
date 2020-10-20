@@ -65,8 +65,8 @@
     "vinyl": "^2.0.2"
   },
   "scripts": {
-    "start": "npm run gulp",
-    "build": "npm run gulp build",
+    "start": "node init && npm run gulp",
+    "build": "node init && npm run gulp build",
     "deploy": "cross-env BASE_URL=\"/modular-admin-html/\" npm run build && gh-pages -d dist",
     "gulp": "gulp --gulpfile build/gulpfile.js",
     "postinstall": "opencollective postinstall"
